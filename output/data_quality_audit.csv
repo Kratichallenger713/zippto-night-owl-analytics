@@ -1,0 +1,8 @@
+issue,rows_affected,action,rows_remaining
+Raw rows in orders.csv,340249,Baseline,340249
+UTC timestamps (legacy_pos),102224,Converted UTC to IST,340249
+City spelling variants,102359,Standardized city names,340249
+Duplicate order IDs,3702,Removed duplicate order records,336547
+Test orders,900,Excluded test orders,335647
+Refund rows,10005,Linked refunds to delivered orders,325642
+Cancelled orders,8661,Excluded from delivered-order dataset,316981
